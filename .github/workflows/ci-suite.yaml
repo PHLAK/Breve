@@ -99,9 +99,11 @@ jobs:
           - 6379:6379
         options: --health-cmd "redis-cli ping" --health-interval=10s --health-timeout=5s --health-retries=3
 
+    continue-on-error: ${{ matrix.php-versions == '8.6' }}
+
     strategy:
       matrix:
-        php-versions: ['8.4', '8.5']
+        php-versions: ['8.4', '8.5', '8.6']
 
     steps:
       - name: Checkout Repository
