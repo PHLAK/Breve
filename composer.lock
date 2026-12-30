@@ -351,16 +351,16 @@
         },
         {
             "name": "illuminate/collections",
-            "version": "v13.48.0",
+            "version": "v13.50.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/collections.git",
-                "reference": "9b4e8bfafbaca7a9628d176c3867e3a7fe893122"
+                "reference": "3c5f3a2c037e0b363ff154f78de275f91789510f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/collections/zipball/9b4e8bfafbaca7a9628d176c3867e3a7fe893122",
-                "reference": "9b4e8bfafbaca7a9628d176c3867e3a7fe893122",
+                "url": "https://api.github.com/repos/illuminate/collections/zipball/3c5f3a2c037e0b363ff154f78de275f91789510f",
+                "reference": "3c5f3a2c037e0b363ff154f78de275f91789510f",
                 "shasum": ""
             },
             "require": {
@@ -407,21 +407,21 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-12-15T09:28:26+00:00",
-            "published-time": "2026-12-16T15:02:50+00:00"
+            "time": "2026-12-29T20:53:16+00:00",
+            "published-time": "2026-12-29T21:47:58+00:00"
         },
         {
             "name": "illuminate/conditionable",
-            "version": "v13.48.0",
+            "version": "v13.50.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/conditionable.git",
-                "reference": "19dceb3868ceae88b68835b30d26af9c24c78882"
+                "reference": "4a257e20072d30c6dfe62b768f461b41d52cedcc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/conditionable/zipball/19dceb3868ceae88b68835b30d26af9c24c78882",
-                "reference": "19dceb3868ceae88b68835b30d26af9c24c78882",
+                "url": "https://api.github.com/repos/illuminate/conditionable/zipball/4a257e20072d30c6dfe62b768f461b41d52cedcc",
+                "reference": "4a257e20072d30c6dfe62b768f461b41d52cedcc",
                 "shasum": ""
             },
             "require": {
@@ -454,21 +454,21 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-12-14T15:38:21+00:00",
-            "published-time": "2026-12-16T15:02:53+00:00"
+            "time": "2026-12-27T02:20:13+00:00",
+            "published-time": "2026-12-29T21:48:03+00:00"
         },
         {
             "name": "illuminate/contracts",
-            "version": "v13.48.0",
+            "version": "v13.50.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/contracts.git",
-                "reference": "6859c4b96f26a2561f94b4b5e034cd827848e3b2"
+                "reference": "74f04870fa8fd70620bec7236852e18a373e68c7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/contracts/zipball/6859c4b96f26a2561f94b4b5e034cd827848e3b2",
-                "reference": "6859c4b96f26a2561f94b4b5e034cd827848e3b2",
+                "url": "https://api.github.com/repos/illuminate/contracts/zipball/74f04870fa8fd70620bec7236852e18a373e68c7",
+                "reference": "74f04870fa8fd70620bec7236852e18a373e68c7",
                 "shasum": ""
             },
             "require": {
@@ -503,25 +503,25 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-12-14T15:36:58+00:00",
-            "published-time": "2026-12-16T15:03:04+00:00"
+            "time": "2026-12-27T02:20:13+00:00",
+            "published-time": "2026-12-29T21:48:18+00:00"
         },
         {
             "name": "illuminate/macroable",
-            "version": "v13.48.0",
+            "version": "v13.50.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/macroable.git",
-                "reference": "8565f7a15a46d8a810e2c9d8988c5d47bbe8e52a"
+                "reference": "9bc928e8a349c494601d895cadbb3afada6a8a23"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/macroable/zipball/8565f7a15a46d8a810e2c9d8988c5d47bbe8e52a",
-                "reference": "8565f7a15a46d8a810e2c9d8988c5d47bbe8e52a",
+                "url": "https://api.github.com/repos/illuminate/macroable/zipball/9bc928e8a349c494601d895cadbb3afada6a8a23",
+                "reference": "9bc928e8a349c494601d895cadbb3afada6a8a23",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2"
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
@@ -550,8 +550,8 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-12-14T15:38:21+00:00",
-            "published-time": "2026-12-16T15:03:29+00:00"
+            "time": "2026-12-27T02:22:25+00:00",
+            "published-time": "2026-12-29T21:48:50+00:00"
         },
         {
             "name": "laravel/serializable-closure",
@@ -617,16 +617,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.13",
+            "version": "2.12.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "3c3d4c57b257654f0d582cc06585717b8bd1dd99"
+                "reference": "debac104e997bfb9b4fa1d259ad0017fa71df393"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/3c3d4c57b257654f0d582cc06585717b8bd1dd99",
-                "reference": "3c3d4c57b257654f0d582cc06585717b8bd1dd99",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/debac104e997bfb9b4fa1d259ad0017fa71df393",
+                "reference": "debac104e997bfb9b4fa1d259ad0017fa71df393",
                 "shasum": ""
             },
             "require": {
@@ -663,7 +663,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "2.11-dev"
+                    "dev-main": "2.13-dev"
                 }
             },
             "autoload": {
@@ -716,8 +716,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-16T03:04:03+00:00",
-            "published-time": "2026-12-16T03:08:07+00:00"
+            "time": "2026-12-30T00:21:53+00:00",
+            "published-time": "2026-12-30T00:29:10+00:00"
         },
         {
             "name": "league/config",
@@ -804,16 +804,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.15.2",
+            "version": "3.17.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "43b160763c066ffa86450b215fde6253e5c866b1"
+                "reference": "05dde16e4a413e72ac500454b4890fb5e4c27057"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
-                "reference": "43b160763c066ffa86450b215fde6253e5c866b1",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/05dde16e4a413e72ac500454b4890fb5e4c27057",
+                "reference": "05dde16e4a413e72ac500454b4890fb5e4c27057",
                 "shasum": ""
             },
             "require": {
@@ -900,14 +900,10 @@
                 {
                     "url": "https://opencollective.com/Carbon#sponsor",
                     "type": "opencollective"
-                },
-                {
-                    "url": "https://tidelift.com/subscription/pkg/packagist-nesbot-carbon?utm_source=packagist-nesbot-carbon&utm_medium=referral&utm_campaign=readme",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-12-02T10:25:43+00:00",
-            "published-time": "2026-12-02T10:36:48+00:00"
+            "time": "2026-12-26T11:48:04+00:00",
+            "published-time": "2026-12-26T11:58:22+00:00"
         },
         {
             "name": "nette/schema",
@@ -979,16 +975,16 @@
         },
         {
             "name": "nette/utils",
-            "version": "v4.1.6",
+            "version": "v4.1.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nette/utils.git",
-                "reference": "6bf24518accf32cf845bca305e0b92078700fd01"
+                "reference": "08d394957db169a7295fcd455f63af200721610d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nette/utils/zipball/6bf24518accf32cf845bca305e0b92078700fd01",
-                "reference": "6bf24518accf32cf845bca305e0b92078700fd01",
+                "url": "https://api.github.com/repos/nette/utils/zipball/08d394957db169a7295fcd455f63af200721610d",
+                "reference": "08d394957db169a7295fcd455f63af200721610d",
                 "shasum": ""
             },
             "require": {
@@ -1038,36 +1034,29 @@
                 {
                     "name": "David Grudl",
                     "homepage": "https://davidgrudl.com"
-                },
-                {
-                    "name": "Nette Community",
-                    "homepage": "https://nette.org/contributors"
                 }
             ],
-            "description": "🛠  Nette Utils: lightweight utilities for string & array manipulation, image handling, safe JSON encoding/decoding, validation, slug or strong password generating etc.",
-            "homepage": "https://nette.org",
+            "description": "🛠 Nette Utils: small, well-tested helpers you would otherwise write yourself. Strings and arrays with UTF-8 in mind, safe JSON, images, validators, the file system and more.",
+            "homepage": "https://doc.nette.org/utils",
             "keywords": [
-                "array",
-                "core",
-                "datetime",
+                "arrays",
+                "filesystem",
+                "helpers",
                 "images",
                 "json",
                 "nette",
-                "paginator",
-                "password",
-                "slugify",
-                "string",
-                "unicode",
+                "slug",
+                "strings",
                 "utf-8",
-                "utility",
+                "utilities",
                 "validation"
             ],
             "support": {
                 "issues": "https://github.com/nette/utils/issues",
-                "source": "https://github.com/nette/utils/tree/v4.1.6"
+                "source": "https://github.com/nette/utils/tree/v4.1.7"
             },
-            "time": "2026-10-20T17:07:56+00:00",
-            "published-time": "2026-10-20T17:48:30+00:00"
+            "time": "2026-12-26T19:58:23+00:00",
+            "published-time": "2026-12-26T20:01:47+00:00"
         },
         {
             "name": "nikic/fast-route",
@@ -1235,16 +1224,16 @@
         },
         {
             "name": "php-di/php-di",
-            "version": "7.1.1",
+            "version": "7.1.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHP-DI/PHP-DI.git",
-                "reference": "f88054cc052e40dbe7b383c8817c19442d480352"
+                "reference": "355f110f31b825364888ece5f46d7b089d4a8622"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHP-DI/PHP-DI/zipball/f88054cc052e40dbe7b383c8817c19442d480352",
-                "reference": "f88054cc052e40dbe7b383c8817c19442d480352",
+                "url": "https://api.github.com/repos/PHP-DI/PHP-DI/zipball/355f110f31b825364888ece5f46d7b089d4a8622",
+                "reference": "355f110f31b825364888ece5f46d7b089d4a8622",
                 "shasum": ""
             },
             "require": {
@@ -1292,20 +1281,16 @@
             ],
             "support": {
                 "issues": "https://github.com/PHP-DI/PHP-DI/issues",
-                "source": "https://github.com/PHP-DI/PHP-DI/tree/7.1.1"
+                "source": "https://github.com/PHP-DI/PHP-DI/tree/7.1.3"
             },
             "funding": [
                 {
                     "url": "https://github.com/mnapoli",
                     "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/php-di/php-di",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2025-08-16T11:10:48+00:00",
-            "published-time": "2025-08-16T11:11:08+00:00"
+            "time": "2026-12-29T10:01:35+00:00",
+            "published-time": "2026-12-29T10:02:14+00:00"
         },
         {
             "name": "php-di/slim-bridge",
@@ -2044,16 +2029,16 @@
         },
         {
             "name": "slim/psr7",
-            "version": "1.8.2",
+            "version": "1.9.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/slimphp/Slim-Psr7.git",
-                "reference": "4c28cf03bed613b450c0dbf2be2969cc9cb04a08"
+                "reference": "c4ed6bffdab83b35799511853295beb22199c4c2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/slimphp/Slim-Psr7/zipball/4c28cf03bed613b450c0dbf2be2969cc9cb04a08",
-                "reference": "4c28cf03bed613b450c0dbf2be2969cc9cb04a08",
+                "url": "https://api.github.com/repos/slimphp/Slim-Psr7/zipball/c4ed6bffdab83b35799511853295beb22199c4c2",
+                "reference": "c4ed6bffdab83b35799511853295beb22199c4c2",
                 "shasum": ""
             },
             "require": {
@@ -2117,23 +2102,23 @@
             ],
             "support": {
                 "issues": "https://github.com/slimphp/Slim-Psr7/issues",
-                "source": "https://github.com/slimphp/Slim-Psr7/tree/1.8.2"
+                "source": "https://github.com/slimphp/Slim-Psr7/tree/1.9.0"
             },
-            "time": "2026-12-07T16:28:07+00:00",
-            "published-time": "2026-12-07T16:49:37+00:00"
+            "time": "2026-12-19T14:51:26+00:00",
+            "published-time": "2026-12-19T15:04:07+00:00"
         },
         {
             "name": "slim/slim",
-            "version": "4.16.1",
+            "version": "4.16.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/slimphp/Slim.git",
-                "reference": "a5deedcc6f62536ea7d0e4a0eca4311e3065091d"
+                "reference": "781bc67c6f96df7290d66f56d0ed60f9b4c3cc6c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/slimphp/Slim/zipball/a5deedcc6f62536ea7d0e4a0eca4311e3065091d",
-                "reference": "a5deedcc6f62536ea7d0e4a0eca4311e3065091d",
+                "url": "https://api.github.com/repos/slimphp/Slim/zipball/781bc67c6f96df7290d66f56d0ed60f9b4c3cc6c",
+                "reference": "781bc67c6f96df7290d66f56d0ed60f9b4c3cc6c",
                 "shasum": ""
             },
             "require": {
@@ -2153,7 +2138,7 @@
                 "guzzlehttp/psr7": "^2.6 || ^3.2",
                 "httpsoft/http-message": "^1.1",
                 "httpsoft/http-server-request": "^1.1",
-                "laminas/laminas-diactoros": "^2.17 || ^3",
+                "laminas/laminas-diactoros": "^2.17 || ^3.9.1",
                 "nyholm/psr7": "^1.8",
                 "nyholm/psr7-server": "^1.1",
                 "phpspec/prophecy": "^1.19",
@@ -2162,10 +2147,10 @@
                 "phpunit/phpunit": "^9.6 || ^10 || ^11 || ^12",
                 "slim/http": "^1.3",
                 "slim/psr7": "^1.6",
-                "squizlabs/php_codesniffer": "^4.0",
-                "vimeo/psalm": "^5 || ^6"
+                "squizlabs/php_codesniffer": "^4.0"
             },
             "suggest": {
+                "ext-dom": "Needed to support XML format in XmlErrorRenderer and to parse XML bodies in BodyParsingMiddleware",
                 "ext-simplexml": "Needed to support XML format in BodyParsingMiddleware",
                 "ext-xml": "Needed to support XML format in BodyParsingMiddleware",
                 "php-di/php-di": "PHP-DI is the recommended container library to be used with Slim",
@@ -2236,8 +2221,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-04T10:01:59+00:00",
-            "published-time": "2026-12-04T10:37:22+00:00"
+            "time": "2026-12-21T20:35:33+00:00",
+            "published-time": "2026-12-21T21:09:38+00:00"
         },
         {
             "name": "slim/twig-view",
@@ -4639,16 +4624,16 @@
         },
         {
             "name": "twig/html-extra",
-            "version": "v3.31.1",
+            "version": "v3.32.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/html-extra.git",
-                "reference": "e25770102c1447ba769fedb76552864a7c82d900"
+                "reference": "1831727b582e0e12f4bf57dd81a80735c8d887df"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/html-extra/zipball/e25770102c1447ba769fedb76552864a7c82d900",
-                "reference": "e25770102c1447ba769fedb76552864a7c82d900",
+                "url": "https://api.github.com/repos/twigphp/html-extra/zipball/1831727b582e0e12f4bf57dd81a80735c8d887df",
+                "reference": "1831727b582e0e12f4bf57dd81a80735c8d887df",
                 "shasum": ""
             },
             "require": {
@@ -4691,7 +4676,7 @@
                 "twig"
             ],
             "support": {
-                "source": "https://github.com/twigphp/html-extra/tree/v3.31.1"
+                "source": "https://github.com/twigphp/html-extra/tree/v3.32.0"
             },
             "funding": [
                 {
@@ -4703,21 +4688,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T11:48:58+00:00",
-            "published-time": "2026-11-24T12:48:56+00:00"
+            "time": "2026-12-06T22:05:29+00:00",
+            "published-time": "2026-12-19T18:44:05+00:00"
         },
         {
             "name": "twig/twig",
-            "version": "v3.31.1",
+            "version": "v3.32.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/Twig.git",
-                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132"
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/Twig/zipball/6f6ec372231b53d1d564567a78beb8844cafa132",
-                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132",
+                "url": "https://api.github.com/repos/twigphp/Twig/zipball/8e37d923b298a6a82023b741ec49db46bf443689",
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689",
                 "shasum": ""
             },
             "require": {
@@ -4772,7 +4757,7 @@
             ],
             "support": {
                 "issues": "https://github.com/twigphp/Twig/issues",
-                "source": "https://github.com/twigphp/Twig/tree/v3.31.1"
+                "source": "https://github.com/twigphp/Twig/tree/v3.32.1"
             },
             "funding": [
                 {
@@ -4784,8 +4769,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T12:48:40+00:00",
-            "published-time": "2026-11-24T12:48:53+00:00"
+            "time": "2026-12-21T07:59:46+00:00",
+            "published-time": "2026-12-21T08:00:16+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
@@ -5808,11 +5793,11 @@
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.4.0",
+            "version": "2.4.1",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/ea68c21b4f16a6969196a8c663dcf58e7bae5504",
-                "reference": "ea68c21b4f16a6969196a8c663dcf58e7bae5504",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/bbf7021779e4d878e07921175373886dc8464944",
+                "reference": "bbf7021779e4d878e07921175373886dc8464944",
                 "shasum": ""
             },
             "require": {
@@ -5868,21 +5853,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-04T09:27:29+00:00",
-            "published-time": "2026-12-04T09:28:08+00:00"
+            "time": "2026-12-21T22:18:31+00:00",
+            "published-time": "2026-12-21T22:18:53+00:00"
         },
         {
             "name": "phpunit/php-code-coverage",
-            "version": "14.6.3",
+            "version": "14.7.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-code-coverage.git",
-                "reference": "f8799c29217d9f8c91fa0948e68dc8ec67b0e0bf"
+                "reference": "f67d86d0fb16dc2cb23b32fd2aa80f2f279a4b2c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/f8799c29217d9f8c91fa0948e68dc8ec67b0e0bf",
-                "reference": "f8799c29217d9f8c91fa0948e68dc8ec67b0e0bf",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/f67d86d0fb16dc2cb23b32fd2aa80f2f279a4b2c",
+                "reference": "f67d86d0fb16dc2cb23b32fd2aa80f2f279a4b2c",
                 "shasum": ""
             },
             "require": {
@@ -5900,7 +5885,7 @@
                 "sebastian/version": "^7.1.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^13.5.2"
+                "phpunit/phpunit": "^13.5.6"
             },
             "suggest": {
                 "ext-pcov": "PHP extension that provides line coverage",
@@ -5909,7 +5894,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "14.6.x-dev"
+                    "dev-main": "14.7.x-dev"
                 }
             },
             "autoload": {
@@ -5938,7 +5923,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/php-code-coverage/issues",
                 "security": "https://github.com/sebastianbergmann/php-code-coverage/security/policy",
-                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.6.3"
+                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.7.3"
             },
             "funding": [
                 {
@@ -5954,8 +5939,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-16T08:50:00+00:00",
-            "published-time": "2026-12-16T08:50:46+00:00"
+            "time": "2026-12-29T05:16:29+00:00",
+            "published-time": "2026-12-29T05:20:35+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
@@ -6256,16 +6241,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "13.5.4",
+            "version": "13.5.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "d46a7351358d328dc47c56555ff4c3a9bb03e692"
+                "reference": "ccc1b6a882b5cc684ea992cd5b82e2e3c07b8c32"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/d46a7351358d328dc47c56555ff4c3a9bb03e692",
-                "reference": "d46a7351358d328dc47c56555ff4c3a9bb03e692",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/ccc1b6a882b5cc684ea992cd5b82e2e3c07b8c32",
+                "reference": "ccc1b6a882b5cc684ea992cd5b82e2e3c07b8c32",
                 "shasum": ""
             },
             "require": {
@@ -6278,25 +6263,25 @@
                 "phar-io/manifest": "^2.0.4",
                 "phar-io/version": "^3.2.1",
                 "php": ">=8.4.1",
-                "phpunit/php-code-coverage": "^14.6.3",
+                "phpunit/php-code-coverage": "^14.7.3",
                 "phpunit/php-file-iterator": "^7.0.2",
                 "phpunit/php-invoker": "^7.0.0",
                 "phpunit/php-text-template": "^6.0.1",
                 "phpunit/php-timer": "^9.0.0",
                 "sebastian/cli-parser": "^5.0.1",
                 "sebastian/comparator": "^8.4.1",
-                "sebastian/diff": "^9.0.1",
+                "sebastian/diff": "^9.0.2",
                 "sebastian/environment": "^9.3.3",
                 "sebastian/exporter": "^8.2.1",
                 "sebastian/file-filter": "^1.0",
                 "sebastian/git-state": "^1.1",
-                "sebastian/global-state": "^9.0.1",
+                "sebastian/global-state": "^9.0.3",
                 "sebastian/object-enumerator": "^8.1.0",
                 "sebastian/recursion-context": "^8.0.1",
                 "sebastian/type": "^7.0.2",
                 "sebastian/version": "^7.1.0",
                 "sebastian/version-requirement": "^1.0.0",
-                "staabm/side-effects-detector": "^1.0.5"
+                "staabm/side-effects-detector": "^1.0.6"
             },
             "bin": [
                 "phpunit"
@@ -6336,7 +6321,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/13.5.4"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/13.5.7"
             },
             "funding": [
                 {
@@ -6344,8 +6329,8 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-16T08:55:50+00:00",
-            "published-time": "2026-12-16T08:57:31+00:00"
+            "time": "2026-12-29T06:18:20+00:00",
+            "published-time": "2026-12-29T06:20:32+00:00"
         },
         {
             "name": "react/cache",
@@ -7108,24 +7093,24 @@
         },
         {
             "name": "sebastian/diff",
-            "version": "9.0.1",
+            "version": "9.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/diff.git",
-                "reference": "a2df6626c1baf31d5a88674882a3072f151b5a26"
+                "reference": "c5e302c86672a6b553d10100c558553583dc22de"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/diff/zipball/a2df6626c1baf31d5a88674882a3072f151b5a26",
-                "reference": "a2df6626c1baf31d5a88674882a3072f151b5a26",
+                "url": "https://api.github.com/repos/sebastianbergmann/diff/zipball/c5e302c86672a6b553d10100c558553583dc22de",
+                "reference": "c5e302c86672a6b553d10100c558553583dc22de",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4"
             },
             "require-dev": {
-                "phpunit/phpunit": "^13.3.1",
-                "symfony/process": "^7.4.17"
+                "phpunit/phpunit": "^13.5.4",
+                "symfony/process": "^7.4.27"
             },
             "type": "library",
             "extra": {
@@ -7163,7 +7148,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/diff/issues",
                 "security": "https://github.com/sebastianbergmann/diff/security/policy",
-                "source": "https://github.com/sebastianbergmann/diff/tree/9.0.1"
+                "source": "https://github.com/sebastianbergmann/diff/tree/9.0.2"
             },
             "funding": [
                 {
@@ -7177,14 +7162,10 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/diff",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-08-25T15:38:55+00:00",
-            "published-time": "2026-08-25T15:39:44+00:00"
+            "time": "2026-12-20T10:16:22+00:00",
+            "published-time": "2026-12-20T10:17:12+00:00"
         },
         {
             "name": "sebastian/environment",
@@ -7496,26 +7477,26 @@
         },
         {
             "name": "sebastian/global-state",
-            "version": "9.0.1",
+            "version": "9.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/global-state.git",
-                "reference": "ba68ba79da690cf7eddefd3ce5b78b20b9ba9945"
+                "reference": "4ea9e9a1af3cdab9ed0129c6e96fe10af5e0a946"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/global-state/zipball/ba68ba79da690cf7eddefd3ce5b78b20b9ba9945",
-                "reference": "ba68ba79da690cf7eddefd3ce5b78b20b9ba9945",
+                "url": "https://api.github.com/repos/sebastianbergmann/global-state/zipball/4ea9e9a1af3cdab9ed0129c6e96fe10af5e0a946",
+                "reference": "4ea9e9a1af3cdab9ed0129c6e96fe10af5e0a946",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4",
-                "sebastian/object-reflector": "^6.0",
-                "sebastian/recursion-context": "^8.0"
+                "sebastian/object-reflector": "^6.1.0",
+                "sebastian/recursion-context": "^8.0.1"
             },
             "require-dev": {
                 "ext-dom": "*",
-                "phpunit/phpunit": "^13.1.13"
+                "phpunit/phpunit": "^13.5.5"
             },
             "type": "library",
             "extra": {
@@ -7546,7 +7527,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/global-state/issues",
                 "security": "https://github.com/sebastianbergmann/global-state/security/policy",
-                "source": "https://github.com/sebastianbergmann/global-state/tree/9.0.1"
+                "source": "https://github.com/sebastianbergmann/global-state/tree/9.0.3"
             },
             "funding": [
                 {
@@ -7560,14 +7541,10 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/global-state",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-06-01T15:11:33+00:00",
-            "published-time": "2026-06-01T15:20:45+00:00"
+            "time": "2026-12-25T11:13:07+00:00",
+            "published-time": "2026-12-25T11:15:26+00:00"
         },
         {
             "name": "sebastian/lines-of-code",
@@ -8065,16 +8042,16 @@
         },
         {
             "name": "staabm/side-effects-detector",
-            "version": "1.0.5",
+            "version": "1.0.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/staabm/side-effects-detector.git",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163"
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/d8334211a140ce329c13726d4a715adbddd0a163",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163",
+                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/8436dff88fffa0ad10c9cb00adc79d2ce258032f",
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f",
                 "shasum": ""
             },
             "require": {
@@ -8083,11 +8060,10 @@
             },
             "require-dev": {
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^1.12.6",
+                "phpstan/phpstan": "^2",
                 "phpunit/phpunit": "^9.6.21",
-                "symfony/var-dumper": "^5.4.43",
-                "tomasvotruba/type-coverage": "1.0.0",
-                "tomasvotruba/unused-public": "1.0.0"
+                "symfony/var-dumper": "^5.4.43|| ^6.0 || ^7.0 || ^8.0",
+                "tomasvotruba/unused-public": "^2"
             },
             "type": "library",
             "autoload": {
@@ -8105,7 +8081,7 @@
             ],
             "support": {
                 "issues": "https://github.com/staabm/side-effects-detector/issues",
-                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.5"
+                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.6"
             },
             "funding": [
                 {
@@ -8113,8 +8089,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-10-20T05:08:20+00:00",
-            "published-time": "2024-10-20T05:09:39+00:00"
+            "time": "2026-12-21T06:49:43+00:00",
+            "published-time": "2026-12-21T06:50:45+00:00"
         },
         {
             "name": "symfony/event-dispatcher",
